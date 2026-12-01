@@ -1,0 +1,34 @@
+{
+  "entities": {
+    "UserProfile": {
+      "collection": "users",
+      "fields": {
+        "uid": { "type": "string", "description": "Firebase Auth user identifier" },
+        "name": { "type": "string", "description": "Customer full name" },
+        "email": { "type": "string", "description": "Customer email address" },
+        "phone": { "type": "string", "description": "Customer contact/WhatsApp phone number" },
+        "address": { "type": "string", "description": "Customer address or residential area" },
+        "createdAt": { "type": "timestamp", "description": "Account registration timestamp" }
+      }
+    },
+    "WhatsAppBooking": {
+      "collection": "whatsapp_bookings",
+      "fields": {
+        "userId": { "type": "string", "description": "User identifier who placed the booking" },
+        "customerName": { "type": "string", "description": "Customer full name" },
+        "customerPhone": { "type": "string", "description": "Customer WhatsApp phone number" },
+        "address": { "type": "string", "description": "Doorstep pickup address or area" },
+        "tvBrand": { "type": "string", "description": "Brand of the television" },
+        "tvSize": { "type": "string", "description": "Screen size of television" },
+        "tvType": { "type": "string", "description": "Type of television (LED, Smart, CRT, etc.)" },
+        "symptomTitle": { "type": "string", "description": "Reported television issue or problem name" },
+        "estimatedCost": { "type": "string", "description": "Preliminary estimate range provided" },
+        "serviceMode": { "type": "string", "description": "doorstep or workshop pickup mode" },
+        "whatsappNumber": { "type": "string", "description": "Shree Sai Electronics contact number" },
+        "status": { "type": "string", "description": "Booking status" },
+        "notes": { "type": "string", "description": "Additional customer notes" },
+        "createdAt": { "type": "timestamp", "description": "Creation timestamp" }
+      }
+    }
+  }
+}
