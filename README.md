@@ -32,3 +32,5 @@ Import the GitHub repository into Vercel and use these project settings:
 - Install command: `npm install`
 
 If using a different Firebase project, add its `VITE_FIREBASE_*` values under **Project Settings → Environment Variables** in Vercel, then redeploy. Also add the deployed domain to Firebase Authentication's authorized domains and configure Firestore rules for the app.
+
+To publish the Firestore security rules for the default project, run `firebase deploy --only firestore:rules` from the project root after signing in to the Firebase CLI.

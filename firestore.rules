@@ -1,6 +1,16 @@
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
+
+    function isShopAdmin() {
+      return request.auth != null
+        && request.auth.token.email == 'nitinkutwal27830@gmail.com';
+    }
+
+    function ownsBooking() {
+      return request.auth != null
+        && resource.data.userId == request.auth.uid;
+    }
     
     // Users Collection
     match /users/{userId} {
@@ -9,8 +19,12 @@ service cloud.firestore {
 
     // WhatsApp Bookings & Quotes Collection
     match /whatsapp_bookings/{bookingId} {
-      allow create: if request.auth != null && request.resource.data.userId == request.auth.uid;
-      allow read, update, delete: if request.auth != null && resource.data.userId == request.auth.uid;
+      allow create: if isShopAdmin()
+        || (request.auth != null && request.resource.data.userId == request.auth.uid);
+      allow read: if isShopAdmin() || ownsBooking();
+      allow update: if isShopAdmin()
+        || (ownsBooking() && request.resource.data.userId == resource.data.userId);
+      allow delete: if isShopAdmin() || ownsBooking();
     }
   }
 }
