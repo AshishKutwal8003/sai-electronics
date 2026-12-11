@@ -1,10 +1,11 @@
 import { TVSymptom, RepairTicket, GalleryItem, ServiceDetail } from '../types';
+import HERO_IMAGE from '../assets/images/hero_tv_repair_workshop_1791015670655.jpg';
+import PANEL_BONDING_IMAGE from '../assets/images/tv_panel_bonding_repair_1791015684106.jpg';
+import MOTHERBOARD_IMAGE from '../assets/images/tv_motherboard_circuit_repair_1791015697168.jpg';
+import BACKLIGHT_IMAGE from '../assets/images/tv_backlight_repair_bench_1791015708939.jpg';
+import OWNER_IMAGE from '../assets/images/nitin_kutwal_owner_uploaded.jpeg';
 
-export const HERO_IMAGE = '/src/assets/images/hero_tv_repair_workshop_1791015670655.jpg';
-export const PANEL_BONDING_IMAGE = '/src/assets/images/tv_panel_bonding_repair_1791015684106.jpg';
-export const MOTHERBOARD_IMAGE = '/src/assets/images/tv_motherboard_circuit_repair_1791015697168.jpg';
-export const BACKLIGHT_IMAGE = '/src/assets/images/tv_backlight_repair_bench_1791015708939.jpg';
-export const OWNER_IMAGE = '/src/assets/images/nitin_kutwal_owner_uploaded.jpeg';
+export { HERO_IMAGE, PANEL_BONDING_IMAGE, MOTHERBOARD_IMAGE, BACKLIGHT_IMAGE, OWNER_IMAGE };
 
 export const SHOP_INFO = {
   name: 'Shree Sai Electronics',
